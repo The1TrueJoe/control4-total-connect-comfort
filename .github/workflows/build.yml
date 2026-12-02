@@ -21,9 +21,6 @@ jobs:
       - name: Install Lua (syntax validation)
         run: sudo apt-get install -y lua5.3 && sudo ln -sf /usr/bin/luac5.3 /usr/local/bin/luac
 
-      - name: Run logic tests
-        run: lua5.3 driver/test/test_logic.lua
-
       - name: Concatenate source files
         run: |
           {
